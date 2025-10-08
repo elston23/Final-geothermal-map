@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Geothermal Map of NZ</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <style>
+    #map { height: 100vh; }
+  </style>
+</head>
+<body>
+  <div id="map"></div>
+
+  <!-- Leaflet core -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Leaflet.heat plugin (bundled version) -->
+  <script src="leaflet-heat.js"></script>
+
+  <!-- Leaflet-AJAX plugin for loading GeoJSON -->
+ <script src="leaflet.ajax.js"></script>
+
+
+  <!-- Your map logic -->
+  <script src="map.js"></script>
+  <script src="legend.js"></script>
+</body>
+</html>
